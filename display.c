@@ -1,12 +1,13 @@
-       
-       
+
 #include <stdio.h>
 #include <unistd.h>
 #include<stdlib.h>
 int main()
    {
-     int choice,i;
-      char que[2][500] = {"What will be the output of the following code?\n""int a = 5, b = 2;\n"
+     int choice,i,score=0;
+     char selected[2];
+      char que[2][500] = {"What will be the output of the following code?\n"
+"int a = 5, b = 2;\n"
 "printf(\"%d\", a / b);\n"
 
 "A. 2.5\n"
@@ -20,13 +21,14 @@ int main()
 "B. while loop\n"
 "C. do-while loop\n"
 "D. Nested for loop\n"
-};	
-     
+};
+     char ans[2]={'B','C'};
+     char ans2[2]={'b','c'};
 
 
 
-     printf("        =========================\n"  
-                "            C PROGRAMMING QUIZ\n"     
+     printf("        =========================\n"
+                "            C PROGRAMMING QUIZ\n"
               "        ==========================\n\n");
               fflush(stdout);
               sleep(1);
@@ -40,20 +42,28 @@ int main()
                  "  Enter your choice\n"  );
        scanf("%d",&choice);
        system("clear");
-       
+
      switch(choice)
      {
          case 1:
          puts("  lets start!");
-         
+
      sleep(1);
 
      for(i=1;i<=2;i++)
    {
     printf(" QUESTION NO.%d\n\n",i);
    printf("%s\n",que[i-1]);
+   printf("Enter your option of your choice\n");
+    fflush(stdout);  
 
-     }
+   scanf(" %c",&selected[i-1]);
+   
+   if((selected[i-1]||ans2[i-1])==(ans[i-1]||ans2[i-1]))
+   {
+       score++;
+   }
+       }
     break;
          case 2:
          puts("Thanks for visiting");
@@ -63,10 +73,17 @@ int main()
          puts("Invalid choice");
          break;
      }
-     
-   
-   
+
+
+
    }
+
+
+
+
+
+
+
 
 
 
