@@ -90,16 +90,16 @@ int main()
      char ans2[10]={'b','c','b','b','c','a','b','c','b','b'};
 
 
-
-     printf("        =========================\n"
-                "            C PROGRAMMING QUIZ\n"
-              "        ==========================\n\n");
+   
+     printf("               =========================\n"
+                "                   C PROGRAMMING QUIZ\n"
+              "               ==========================\n\n");
               fflush(stdout);
               sleep(1);
 
 
-  printf(" welcome to the c quiz game!\n\n"
-         " lets solve problem!\n\n");
+  printf(" 🎉 welcome to the c quiz game!\n\n"
+         "  ✨️ lets solve problem!\n\n");
 
            puts("  1. Start quiz.\n"
                 "  2. Exit.\n\n"
@@ -110,7 +110,7 @@ int main()
      switch(choice)
      {
          case 1:
-         puts("  lets start!\n");
+         puts("  LETS START!\n");
 
      sleep(1);
 
@@ -131,7 +131,24 @@ system("clear");
       }
    
   printf("\n");
-printf("%d",score);
+  printf("               =========================\n"
+                "                       RESULT\n"
+        "               ==========================\n\n");
+
+       if(score<=7&&score>0)
+      { 
+      printf("Well done!\n\n");
+      
+      }
+      else if (score>=7)
+      {
+          printf("Excellent✨️\n\n");     
+      }
+     else if(score==0) 
+     {
+          printf("No worry!Try next time\n\n");
+     }
+       printf("Your score is :- %d",score);
     break;
          case 2:
          puts("Thanks for visiting");
