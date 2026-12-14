@@ -123,7 +123,7 @@ int main()
 
    scanf(" %c",&selected[i-1]);
    
-   if((selected[i-1]==ans2[i-1])||(selected[i-1]==ans2[i-1]))
+   if((selected[i-1]==ans[i-1])||(selected[i-1]==ans2[i-1]))
    {
        score++;
    }
