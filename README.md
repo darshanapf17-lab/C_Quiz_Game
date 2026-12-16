@@ -17,20 +17,12 @@ Concepts Used
 - Loops
 - Conditional statements
 - Switch statement
-- Functions
 
 Technologies Used
 
 - C Programming
 - Clang Compiler
-- Termux
-
-How to Run
-
-git clone https://github.com/darshanapf17-lab/C_Quiz_Game.git
-cd C_Quiz_Game
-clang quiz_game.c -o quiz_game
-./quiz_game
+- termux
 
 Purpose
 
